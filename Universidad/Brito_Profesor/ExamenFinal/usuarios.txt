@@ -1,0 +1,6 @@
+admin
+1234
+
+vendedor
+4321
+
