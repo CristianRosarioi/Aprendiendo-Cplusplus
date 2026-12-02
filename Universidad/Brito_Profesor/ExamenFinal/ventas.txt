@@ -1,0 +1,4 @@
+Recibo      Usuario (perfil)           Nombre del cliente            Fecha         Total con ITBIS
+------------------------------------------------------------------------------------------
+1           Cristian (Vendedor)        yonathan                      02/12/2026    14750.00
+2           brito (Vendedor)           Roberto                       02/12/2026    11800.00

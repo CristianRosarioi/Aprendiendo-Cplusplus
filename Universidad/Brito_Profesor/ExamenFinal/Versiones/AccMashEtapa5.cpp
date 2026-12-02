@@ -10,6 +10,7 @@ Matricula: 100806653
 #include <iostream>
 #include <iomanip>
 #include <fstream>
+#include <cstdlib>
 using namespace std;
 
 // Arreglos para guardar los productos leidos del archivo menu.txt
@@ -26,7 +27,7 @@ void mostrarMenu();
 string obtenerPerfume(int opcion);
 double obtenerPrecio(int opcion);
 double calcularITBIS(double subtotal);
-void mostrarFactura(int cantidades[]);
+void mostrarFactura(int cantidades[], string nombreCliente, string telefonoCliente);
 void guardarRecibo(int cantidades[], string nombreCliente, string telefonoCliente);
 void guardarCliente(string nombreCliente, string telefonoCliente);
 
@@ -46,6 +47,9 @@ int main() {
     if (!validarUsuario()) {
         return 0;
     }
+
+    // Limpiar la pantalla despues de iniciar sesion correctamente
+    system("cls");
 
     // Leer los productos del archivo menu.txt
     if (!cargarMenu()) {
@@ -104,7 +108,7 @@ int main() {
     getline(cin, telefonoCliente);
 
     // Mostrar factura al finalizar
-    mostrarFactura(cantidades);
+    mostrarFactura(cantidades, nombreCliente, telefonoCliente);
 
     // Guardar los datos del cliente
     guardarCliente(nombreCliente, telefonoCliente);
@@ -182,8 +186,13 @@ bool cargarMenu() {
     while (totalProductos < MAX_PRODUCTOS &&
            getline(archivo, nombresPerfumes[totalProductos])) {
 
-        if (nombresPerfumes[totalProductos] == "" ||
-            !(archivo >> preciosPerfumes[totalProductos]) ||
+        // Ignorar las lineas vacias del archivo
+        if (nombresPerfumes[totalProductos] == "") {
+            continue;
+        }
+
+        // Validar el precio del perfume
+        if (!(archivo >> preciosPerfumes[totalProductos]) ||
             preciosPerfumes[totalProductos] <= 0) {
 
             cout << "Error en los datos del archivo menu.txt" << endl;
@@ -291,7 +300,7 @@ double calcularITBIS(double subtotal) {
 }
 
 // Funcion que genera la factura
-void mostrarFactura(int cantidades[]) {
+void mostrarFactura(int cantidades[], string nombreCliente, string telefonoCliente) {
 
     double subtotal = 0;
     double itbis;
@@ -304,6 +313,11 @@ void mostrarFactura(int cantidades[]) {
     cout << "                       ACCESORIOS MASHIAJ" << endl;
     cout << "                         FACTURA DE COMPRA" << endl;
     cout << "========================================================================" << endl;
+
+    // Mostrar los datos del cliente en la factura de pantalla
+    cout << "Nombre del cliente: " << nombreCliente << endl;
+    cout << "Numero de telefono: " << telefonoCliente << endl;
+    cout << endl;
 
     cout << fixed << setprecision(2);
 
@@ -430,7 +444,7 @@ void guardarRecibo(int cantidades[], string nombreCliente, string telefonoClient
 
     archivo << "TOTAL GENERAL: RD$ " << totalGeneral << endl;
 
-    archivo << "========================================================================" << endl;
+    archivo << "===============================================================" << endl;
 
     archivo << "Gracias por comprar en Accesorios Mashiaj." << endl;
 
@@ -443,8 +457,8 @@ void guardarRecibo(int cantidades[], string nombreCliente, string telefonoClient
 // Funcion que guarda los datos del cliente
 void guardarCliente(string nombreCliente, string telefonoCliente) {
 
-    // Abrir el archivo cliente.txt en modo salida
-    fstream archivo("cliente.txt", ios::out);
+    // Abrir el archivo cliente.txt en modo agregar
+    fstream archivo("cliente.txt", ios::app);
 
     // Validar que el archivo se haya abierto
     if (!archivo.is_open()) {
@@ -455,7 +469,7 @@ void guardarCliente(string nombreCliente, string telefonoCliente) {
     // Escribir los datos del cliente
     archivo << "DATOS DEL CLIENTE" << endl;
     archivo << "Nombre: " << nombreCliente << endl;
-    archivo << "Telefono: " << telefonoCliente << endl;
+    archivo << "Telefono: " << telefonoCliente << endl << endl;
 
     // Cerrar el archivo
     archivo.close();

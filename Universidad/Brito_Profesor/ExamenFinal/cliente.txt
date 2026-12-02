@@ -1,3 +1,15 @@
 DATOS DEL CLIENTE
-Nombre: cristian
-Telefono: 8098983345
+Nombre: Ruben
+Telefono: 8290986543
+DATOS DEL CLIENTE
+Nombre: angel
+Telefono: 8098889999
+
+DATOS DEL CLIENTE
+Nombre: yonathan
+Telefono: 8099998844
+
+DATOS DEL CLIENTE
+Nombre: Roberto
+Telefono: 8094442345
+
