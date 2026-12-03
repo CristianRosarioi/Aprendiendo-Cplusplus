@@ -1,0 +1,1 @@
+Este programa crea usuarios en usuarios.txt. Compilarlo y ejecutarlo por separado en la carpeta del simulacro que quieres usar. No compilar junto al programa principal porque cada uno tiene su propio main().

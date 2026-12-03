@@ -1,0 +1,11 @@
+POSIBILIDAD 9 - Guardar todas las facturas completas
+
+Cambia recibo.txt a ios::app para conservar facturas detalladas; ventas.txt sigue conservando una fila por venta.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 09_Historial_Facturas.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.

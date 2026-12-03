@@ -1,0 +1,11 @@
+POSIBILIDAD 6 - Contar ventas y calcular recaudacion
+
+Solo Dueno puede ver cantidad de ventas y suma del importe final de cada fila en ventas.txt.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 06_Reporte_Ventas_Dueno.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.

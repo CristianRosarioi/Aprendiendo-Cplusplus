@@ -1,0 +1,19 @@
+VERSION MODULAR - ETAPA 6
+
+Archivos .h: declaran funciones y datos compartidos.
+Archivos .cpp: contienen el codigo de las funciones.
+main.cpp: coordina la ejecucion.
+
+Compilar TODO JUNTO (Windows o Mac/Linux):
+  g++ -std=c++17 main.cpp usuarios.cpp productos.cpp ventas.cpp facturas.cpp clientes.cpp -o AccMash_Modular.exe
+
+Windows: ./AccMash_Modular.exe
+Mac/Linux: ./AccMash_Modular.exe (la orden system("cls") solo sirve en Windows; cambia a system("clear") para Mac).
+
+GuardarUsuario.cpp es un SEGUNDO programa, NO lo incluyas en la compilacion principal porque tiene otro main.
+Para compilar el programa de registro:
+  g++ -std=c++17 GuardarUsuario.cpp -o GuardarUsuario.exe
+
+Usuarios de practica: DuenoDemo / 1234; VendedorDemo / 5678.
+No reemplaces tus archivos reales de usuarios ni ventas: trabaja sobre copia.
+Esta version modular conserva el funcionamiento de la etapa 6, sin combinar las otras posibilidades.

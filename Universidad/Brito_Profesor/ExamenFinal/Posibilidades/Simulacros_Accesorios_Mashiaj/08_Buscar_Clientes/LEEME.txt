@@ -1,0 +1,11 @@
+POSIBILIDAD 8 - Consultar datos de un cliente por nombre
+
+Busca coincidencia exacta de nombre en cliente.txt y muestra el telefono; no cambia registros.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 08_Buscar_Clientes.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.

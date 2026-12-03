@@ -1,0 +1,11 @@
+POSIBILIDAD 4 - Administrar catalogo: agregar, cambiar precio, eliminar
+
+Solo el Dueno puede cambiar menu.txt. No controla unidades de stock, solo nombres y precios.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 04_Editar_Productos_Dueno.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.

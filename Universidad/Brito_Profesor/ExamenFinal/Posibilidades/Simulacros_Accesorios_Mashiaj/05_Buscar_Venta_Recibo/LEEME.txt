@@ -1,0 +1,11 @@
+POSIBILIDAD 5 - Buscar una venta por su recibo
+
+Consulta una fila de ventas.txt utilizando su numero. No busca el detalle de perfumes.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 05_Buscar_Venta_Recibo.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.

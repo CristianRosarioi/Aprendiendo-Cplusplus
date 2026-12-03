@@ -1,0 +1,11 @@
+POSIBILIDAD 1 - Permisos por perfil
+
+Solo Dueno puede consultar ventas; Vendedor puede realizar ventas. No se modifica el registro de usuarios.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 01_Permisos_Dueno_Vendedor.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.

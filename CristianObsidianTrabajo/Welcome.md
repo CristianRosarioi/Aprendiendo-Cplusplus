@@ -7,3 +7,6 @@ quiero hacer varias versiones con cosas diferentes de posibilidades que el profe
 y otras posibilidades que haya de cosas que el nos ponga a agregar tu las pones tambien. 
 
 entonces mira, el de la division haces una carpeta con todo ahi como te dije, los otros me das el codigo de cada uno separado con sus cambios y arriba le pones un comentario corto que diga que hace diferente para yo tenerlo ahi, y cada posibilidad en un .cpp separado, para yo guardarmelos y en caso de ir cogiendo fragmento de codigos y agregandolo a mi programa principal, y recuerda todo igual bien comentada y nada raro que no hayamos visto. 
+
+
+agregar otro que tenga mas control el admin como de inventario de crear usuarios y otras cosas 

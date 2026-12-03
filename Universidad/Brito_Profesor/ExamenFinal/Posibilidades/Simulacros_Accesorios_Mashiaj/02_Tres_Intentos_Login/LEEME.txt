@@ -1,0 +1,11 @@
+POSIBILIDAD 2 - Tres oportunidades de inicio de sesion
+
+Pide credenciales hasta 3 veces; si falla las tres, el programa finaliza.
+
+Compilar (en esta misma carpeta):
+  g++ -std=c++17 02_Tres_Intentos_Login.cpp -o Programa.exe
+Ejecutar:
+  ./Programa.exe
+Usuarios de PRUEBA: DuenoDemo / 1234 y VendedorDemo / 5678
+Los datos de prueba no son para usarlos como contrasenas reales.
+Usa copias separadas de ventas.txt y cliente.txt.
